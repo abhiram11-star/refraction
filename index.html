@@ -1,0 +1,655 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atmospheric Refraction | Physics Seminar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    
+<!-- ANIMATED SUNRISE AND SUNSET BACKGROUND -->
+
+<div class="sky sunrise"></div>
+<div class="sky sunset"></div>
+
+<div class="sun-scene">
+    <div class="sun-glow"></div>
+    <div class="animated-sun"></div>
+</div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <h2>☀ Atmosphere</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#science">Seminar</a>
+            <a href="#quiz">Quiz</a>
+        </nav>
+    </header>
+
+    <!-- OPENING -->
+    <section class="hero" id="home">
+        <p class="eyebrow">CLASS 10 PHYSICS SEMINAR</p>
+
+        <h1>ATMOSPHERIC<br>REFRACTION</h1>
+
+        <p class="hero-text">
+            How Earth's Atmosphere Bends Light
+        </p>
+
+        <a href="#science" class="explore-btn">
+            Explore the Seminar ↓
+        </a>
+    </section>
+
+    <main id="science">
+
+        <!-- TOPICS -->
+        <section class="content-section">
+            <span class="section-number">SEMINAR OVERVIEW</span>
+            <h2>Topics for Seminar Discussion</h2>
+
+            <p>
+                1. Introduction to Atmospheric Refraction
+                <br><br>
+                2. Role of Earth's Atmosphere in Refraction
+                <br><br>
+                3. Advance Sunrise – Why Do We See the Sun Early?
+                <br><br>
+                4. Delayed Sunset – Why Does the Sun Set Late?
+                <br><br>
+                5. Actual Position vs Apparent Position of the Sun
+                <br><br>
+                6. Flattening of the Sun at Sunrise and Sunset
+                <br><br>
+                7. Real-Life Applications and Conclusion
+            </p>
+        </section>
+
+        <!-- TOPIC 1 -->
+        <section class="content-section">
+            <span class="section-number">01</span>
+            <h2>Introduction to Atmospheric Refraction</h2>
+
+            <h3>What is atmospheric refraction?</h3>
+
+            <p>
+                Atmospheric refraction is the bending of light as it
+                travels through Earth's atmosphere. Because air density
+                changes with height, the refractive index of air also
+                changes, so a ray of sunlight gradually changes direction.
+            </p>
+
+            <br>
+
+            <h3>Why does light change direction?</h3>
+
+            <p>
+                Light travels at slightly different speeds in air of
+                different densities. As sunlight passes through these
+                changing layers, its path curves towards the denser air
+                near the ground.
+            </p>
+        </section>
+
+        <!-- TOPIC 2 -->
+        <section class="content-section">
+            <span class="section-number">02</span>
+            <h2>Role of Earth's Atmosphere in Refraction</h2>
+
+            <p>
+                The atmosphere acts like a continuously changing optical
+                medium.
+            </p>
+
+            <p>
+                Earth is surrounded by layers of air, including the
+                troposphere, stratosphere, mesosphere, thermosphere and
+                exosphere. Air is generally denser near Earth's surface
+                and becomes thinner with increasing altitude. Temperature
+                and pressure also vary with height. These changes make
+                the refractive index of air vary gradually, causing
+                sunlight to bend as it travels through the atmosphere.
+            </p>
+
+            <p>
+                The bending is strongest for rays travelling close to
+                the horizon.
+            </p>
+
+            <p>
+                This makes celestial objects appear slightly higher
+                than their actual positions.
+            </p>
+
+            <br>
+
+            <h3>How the Atmosphere Bends Sunlight</h3>
+
+            <h3>Remember</h3>
+
+            <p>
+                • Air density generally increases closer to the ground.
+                <br><br>
+                • Sunlight bends gradually as it passes through air of
+                changing density.
+                <br><br>
+                • The curved light path makes the Sun appear higher
+                in the sky.
+            </p>
+        </section>
+
+        <!-- TOPIC 3 -->
+        <section class="content-section">
+            <span class="section-number">03</span>
+            <h2>Advance Sunrise – Why Do We See the Sun Early?</h2>
+
+            <h3>Meaning of advance sunrise</h3>
+
+            <p>
+                We can see the Sun a little before it has actually
+                crossed the horizon. This is called advance sunrise.
+                Atmospheric refraction bends the Sun's rays downwards
+                towards Earth, so the Sun's apparent position is higher
+                than its actual position.
+            </p>
+
+            <p>
+                As a result, the Sun becomes visible about 2 minutes
+                before the geometrical sunrise under typical conditions.
+                The exact time can vary with atmospheric conditions
+                and location.
+            </p>
+
+            <br>
+
+            <h3>Visual Explanation – Advance Sunrise</h3>
+
+<div class="science-diagram">
+
+    <svg viewBox="0 0 700 390" width="100%"
+         xmlns="http://www.w3.org/2000/svg">
+
+        <defs>
+            <linearGradient id="skyGradient" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#26345c"/>
+                <stop offset="100%" stop-color="#e58b65"/>
+            </linearGradient>
+        </defs>
+
+        <rect width="700" height="390" rx="18" fill="url(#skyGradient)"/>
+
+        <!-- Horizon -->
+        <path d="M0 270 H700" stroke="#ffffff"
+              stroke-width="2"/>
+
+        <!-- Ground -->
+        <path d="M0 270 H700 V390 H0 Z" fill="#25213a"/>
+
+        <!-- Actual Sun -->
+        <circle cx="155" cy="320" r="24" fill="#ffb34d"/>
+        <text x="155" y="365" text-anchor="middle"
+              fill="white" font-size="16">Actual Sun</text>
+
+        <!-- Apparent Sun -->
+        <circle cx="155" cy="135" r="28" fill="#ffe49a"/>
+        <text x="155" y="95" text-anchor="middle"
+              fill="white" font-size="16">Apparent Sun</text>
+
+        <!-- Curved sunlight path -->
+        <path d="M155 320 Q310 290 420 210 T590 270"
+              fill="none" stroke="#ffe49a"
+              stroke-width="4"/>
+
+        <!-- Straight backward line -->
+        <path d="M155 135 L590 270"
+              stroke="#ffffff" stroke-width="2"
+              stroke-dasharray="9 8"/>
+
+        <!-- Observer -->
+        <circle cx="590" cy="240" r="9" fill="white"/>
+        <path d="M590 250 V270 M590 257 L575 265 M590 257 L605 265"
+              stroke="white" stroke-width="4"
+              stroke-linecap="round"/>
+
+        <text x="590" y="215" text-anchor="middle"
+              fill="white" font-size="16">Observer</text>
+
+        <text x="350" y="35" text-anchor="middle"
+              fill="white" font-size="19"
+              font-weight="bold">Advance Sunrise</text>
+
+        <text x="350" y="375" text-anchor="middle"
+              fill="#ffe49a" font-size="13">
+            Illustrative diagram — not to scale
+        </text>
+
+    </svg>
+
+</div>
+
+            <h3>Why does it happen?</h3>
+
+            <p>
+                • Sunlight follows a curved path through the atmosphere.
+                <br><br>
+                • Our eyes trace the ray back in a straight line.
+                <br><br>
+                • The Sun therefore appears above the horizon before
+                it is physically there.
+            </p>
+        </section>
+
+        <!-- TOPIC 4 -->
+        <section class="content-section">
+            <span class="section-number">04</span>
+            <h2>Delayed Sunset – Why Does the Sun Set Late?</h2>
+
+            <h3>Meaning of delayed sunset</h3>
+
+            <p>
+                After the Sun has actually moved just below the horizon,
+                its light can still reach our eyes because the atmosphere
+                bends the rays towards Earth. The Sun therefore appears
+                slightly above the horizon for a short time even though
+                its actual position is below it.
+            </p>
+
+            <p>
+                This effect extends daylight by about 2 minutes at
+                sunset in typical conditions.
+            </p>
+
+<div class="science-diagram">
+    <svg viewBox="0 0 700 360" width="100%"
+         xmlns="http://www.w3.org/2000/svg">
+
+        <defs>
+            <linearGradient id="eveningSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#29234e"/>
+                <stop offset="100%" stop-color="#e57b58"/>
+            </linearGradient>
+        </defs>
+
+        <rect width="700" height="360" rx="18" fill="url(#eveningSky)"/>
+
+        <path d="M0 255 H700" stroke="white" stroke-width="2"/>
+        <path d="M0 255 H700 V360 H0 Z" fill="#242039"/>
+
+        <!-- Actual Sun below horizon -->
+        <circle cx="160" cy="300" r="28" fill="#ffad55"/>
+        <text x="160" y="345" text-anchor="middle"
+              fill="white" font-size="15">Actual Sun</text>
+
+        <!-- Apparent Sun above horizon -->
+        <circle cx="160" cy="145" r="28" fill="#ffe49a"/>
+        <text x="160" y="105" text-anchor="middle"
+              fill="white" font-size="15">Apparent Sun</text>
+
+        <!-- Curved light ray -->
+        <path d="M160 300 Q330 285 430 200 T590 255"
+              fill="none" stroke="#ffe49a" stroke-width="4"/>
+
+        <!-- Observer -->
+        <circle cx="590" cy="225" r="9" fill="white"/>
+        <path d="M590 235 V255 M590 242 L575 250 M590 242 L605 250"
+              stroke="white" stroke-width="4"
+              stroke-linecap="round"/>
+
+        <text x="590" y="200" text-anchor="middle"
+              fill="white" font-size="15">Observer</text>
+
+        <text x="350" y="35" text-anchor="middle"
+              fill="white" font-size="20" font-weight="bold">
+            Delayed Sunset
+        </text>
+
+        <text x="350" y="345" text-anchor="middle"
+              fill="#ffe49a" font-size="12">
+            Illustrative diagram — not to scale
+        </text>
+    </svg>
+</div>
+
+        </section>
+
+        <!-- TOPIC 5 -->
+        <section class="content-section">
+            <span class="section-number">05</span>
+            <h2>Actual Position vs Apparent Position of the Sun</h2>
+
+            <h3>Actual position</h3>
+
+            <p>
+                The real position of the Sun in the sky, before
+                accounting for the bending of its light.
+            </p>
+
+            <br>
+
+            <h3>Apparent position</h3>
+
+            <p>
+                The position where the Sun appears to be when we look
+                along the direction from which its refracted light
+                reaches our eyes.
+            </p>
+
+            <p>
+                Near the horizon, the apparent Sun is higher than its
+                actual position.
+            </p>
+
+<div class="science-diagram">
+    <svg viewBox="0 0 700 390" width="100%"
+         xmlns="http://www.w3.org/2000/svg">
+
+        <defs>
+            <linearGradient id="positionSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#202b52"/>
+                <stop offset="100%" stop-color="#d98468"/>
+            </linearGradient>
+        </defs>
+
+        <rect width="700" height="390" rx="18" fill="url(#positionSky)"/>
+
+        <!-- Horizon -->
+        <path d="M0 285 H700" stroke="white" stroke-width="2"/>
+
+        <!-- Ground -->
+        <path d="M0 285 H700 V390 H0 Z" fill="#25213a"/>
+
+        <!-- Actual Sun -->
+        <circle cx="165" cy="315" r="25" fill="#ffad55"/>
+        <text x="165" y="360" text-anchor="middle"
+              fill="white" font-size="15">Actual Position</text>
+
+        <!-- Apparent Sun -->
+        <circle cx="165" cy="145" r="27" fill="#ffe49a"/>
+        <text x="165" y="105" text-anchor="middle"
+              fill="white" font-size="15">Apparent Position</text>
+
+        <!-- Observer -->
+        <circle cx="590" cy="275" r="9" fill="white"/>
+        <path d="M590 284 V305 M590 291 L575 300 M590 291 L605 300"
+              stroke="white" stroke-width="4"
+              stroke-linecap="round"/>
+        <text x="590" y="250" text-anchor="middle"
+              fill="white" font-size="15">Observer</text>
+
+        <!-- Actual direction -->
+        <path d="M165 315 L590 275"
+              stroke="#ffad55" stroke-width="3"
+              stroke-dasharray="8 7"/>
+
+        <!-- Apparent direction -->
+        <path d="M165 145 L590 275"
+              stroke="#ffe49a" stroke-width="3"
+              stroke-dasharray="8 7"/>
+
+        <!-- Labels -->
+        <text x="350" y="35" text-anchor="middle"
+              fill="white" font-size="20" font-weight="bold">
+            Actual vs Apparent Position
+        </text>
+
+        <text x="350" y="375" text-anchor="middle"
+              fill="#ffe49a" font-size="12">
+            Conceptual comparison — not to scale
+        </text>
+    </svg>
+</div>
+
+        </section>
+
+        <!-- TOPIC 6 -->
+        <section class="content-section">
+            <span class="section-number">06</span>
+            <h2>Flattening of the Sun at Sunrise and Sunset</h2>
+
+            <h3>Why does the Sun look oval?</h3>
+
+            <p>
+                Near the horizon, light from the Sun's lower edge passes
+                through denser air than light from its upper edge.
+                The lower edge is refracted more strongly, lifting it
+                more than the upper edge. This difference in refraction
+                compresses the Sun's vertical appearance, making it
+                look flattened.
+            </p>
+
+            <p>
+                The Sun is still nearly circular; the atmosphere
+                changes its apparent shape.
+            </p>
+
+<div class="science-diagram">
+
+    <svg viewBox="0 0 700 370" width="100%"
+         xmlns="http://www.w3.org/2000/svg">
+
+        <defs>
+            <linearGradient id="flattenSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#24264d"/>
+                <stop offset="100%" stop-color="#e58b62"/>
+            </linearGradient>
+
+            <linearGradient id="sunColour" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fff0a8"/>
+                <stop offset="100%" stop-color="#ff9b45"/>
+            </linearGradient>
+        </defs>
+
+        <rect width="700" height="370" rx="18" fill="url(#flattenSky)"/>
+
+        <!-- Horizon -->
+        <path d="M0 275 H700" stroke="white"
+              stroke-width="2" stroke-dasharray="7 6"/>
+
+        <!-- Ground -->
+        <path d="M0 275 H700 V370 H0 Z" fill="#25213a"/>
+
+        <!-- Normal circular Sun -->
+        <circle cx="185" cy="150" r="55"
+                fill="url(#sunColour)"/>
+
+        <text x="185" y="230" text-anchor="middle"
+              fill="white" font-size="17">
+            Normal appearance
+        </text>
+
+        <!-- Flattened Sun -->
+        <ellipse cx="510" cy="150" rx="70" ry="31"
+                 fill="url(#sunColour)"/>
+
+        <text x="510" y="230" text-anchor="middle"
+              fill="white" font-size="17">
+            Flattened appearance
+        </text>
+
+        <!-- Labels -->
+        <text x="350" y="35" text-anchor="middle"
+              fill="white" font-size="21" font-weight="bold">
+            Flattening of the Sun
+        </text>
+
+        <text x="350" y="320" text-anchor="middle"
+              fill="#ffe49a" font-size="15">
+            Near sunrise and sunset
+        </text>
+
+        <text x="350" y="345" text-anchor="middle"
+              fill="white" font-size="12">
+            Illustrative comparison — not to scale
+        </text>
+
+    </svg>
+
+</div>
+
+        </section>
+
+        <!-- TOPIC 7 -->
+        <section class="content-section">
+            <span class="section-number">07</span>
+            <h2>Real-Life Applications and Conclusion</h2>
+
+            <h3>Applications</h3>
+
+            <p>
+                • Explains why we see the Sun slightly before sunrise
+                and after sunset.
+                <br><br>
+                • Helps astronomers understand the apparent positions
+                of stars and planets.
+                <br><br>
+                • Important when making precise observations near
+                the horizon.
+            </p>
+
+            <br>
+
+            <h3>Conclusion</h3>
+
+            <p>
+                Atmospheric refraction is a natural effect caused by
+                changes in the density of air. It bends sunlight and
+                changes the apparent position and shape of objects in
+                the sky. It explains advance sunrise, delayed sunset
+                and the flattened appearance of the Sun near the horizon.
+            </p>
+
+            <br>
+
+            <h3>Key Idea</h3>
+
+            <p>
+                We see the Sun where its light appears to come from,
+                not exactly where it is.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- QUIZ -->
+    <section class="quiz-section" id="quiz">
+
+        <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+
+        <h2>Atmospheric Refraction Quiz</h2>
+
+        <div id="quiz-container">
+            <h3 id="question">Question will appear here</h3>
+
+            <div id="options"></div>
+
+            <p id="feedback"></p>
+
+            <button id="next-btn">Next Question →</button>
+        </div>
+
+        <p id="score">Score: 0</p>
+
+    </section>
+
+
+<!-- CINEMATIC SUNSET FINALE -->
+
+<footer class="cinematic-finale" id="thank-you">
+
+    <!-- SUNSET BACKGROUND -->
+    <div class="finale-sky"></div>
+    <div class="finale-sun"></div>
+    <div class="finale-horizon"></div>
+    <div class="finale-ground"></div>
+
+    <!-- INTRODUCTION -->
+    <div class="finale-content">
+
+        <p class="finale-tag">OUR JOURNEY THROUGH LIGHT</p>
+
+        <h2 class="finale-heading">
+            THE END<span>...</span>
+        </h2>
+
+        <p class="finale-subheading">
+            Every ray of light tells a story.
+        </p>
+
+        <div class="finale-line"></div>
+
+        <!-- THANK YOU -->
+        <div class="thankyou-block">
+            <p class="thankyou-small">WITH GRATITUDE</p>
+            <h2 class="thankyou-title">THANK YOU</h2>
+            <p class="thankyou-description">
+                Thank you for joining us on this journey
+                through the wonders of Atmospheric Refraction.
+            </p>
+        </div>
+
+        
+<!-- CINEMA STYLE ROLLING CREDITS -->
+
+<div class="cinema-credits">
+
+    <p class="credits-intro">THE PEOPLE BEHIND THE JOURNEY</p>
+
+    <div class="credits-roll-window">
+
+        <div class="credits-roll-content">
+
+            <p class="roll-label">PRESENTED BY</p>
+
+            <h2 class="roll-main-title">OUR TEAM</h2>
+
+            <div class="roll-line"></div>
+
+            <p class="roll-role">PRESENTATION TEAM</p>
+
+            <h3>Anjan</h3>
+            <h3>Abhiram-technical head</h3>
+            <h3>Navaneet</h3>
+            <h3>Jitendra</h3>
+            <h3>Alok</h3>
+            <h3>Aprameya</h3>
+            <h3>Deekshith</h3>
+            <h3>Jeeva</h3>
+            <h3>Keerthan</h3>
+            <h3>Havesh</h3>
+            <h3>Aarav-team leader</h3>
+
+            <div class="roll-line"></div>
+
+            <p class="roll-role">A CLASS 10 PHYSICS SEMINAR</p>
+
+            <h2 class="roll-subject">ATMOSPHERIC<br>REFRACTION</h2>
+
+            <p class="roll-ending">EXPLORING THE SCIENCE BEHIND THE LIGHT WE SEE</p>
+
+            <div class="roll-star">✦</div>
+
+            <h2 class="roll-final">THANK YOU</h2>
+
+            <p class="roll-last">THE END</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
